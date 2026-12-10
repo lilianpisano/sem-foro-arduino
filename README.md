@@ -1,1 +1,1 @@
-# sem-foro-arduino
+# semáforo-arduino
