@@ -12,12 +12,12 @@ void setup() {
 void loop() {
   // Fase verde: carros seguem (4 segundos)
   digitalWrite(VERDE, HIGH);
-  delay(4000);
+  delay(5000);
   digitalWrite(VERDE, LOW);
 
   // Fase amarela: atenção (2 segundos)
   digitalWrite(AMARELO, HIGH);
-  delay(2000);
+  delay(1000);
   digitalWrite(AMARELO, LOW);
 
   // Fase vermelha: carros param (5 segundos)
