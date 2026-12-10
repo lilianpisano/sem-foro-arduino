@@ -1,4 +1,4 @@
-// Semáforo — versão 1
+// Semáforo — versão 2
 const int VERMELHO = 12;
 const int AMARELO = 11;
 const int VERDE = 10;
