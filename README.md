@@ -142,11 +142,9 @@ A proposta se aproxima da Cultura Maker porque os estudantes aprendem construind
 
 ## 9. Registro do projeto
 
-**Circuito no Tinkercad:** INSIRA AQUI O LINK COMPARTILHÁVEL DO SEU CIRCUITO.
+**Circuito no Tinkercad: https://www.tinkercad.com/things/lGlkLvMCrb4-spectacular-vihelmo
 
 **Imagem do circuito:**
-
-Adicione a captura de tela da montagem do Tinkercad ao repositório com o nome `circuito-semaforo.png`.
 
 ![Circuito do semáforo](circuito-semaforo.png)
 
